@@ -66,7 +66,10 @@ Options:
   --correct                     Correct the filesystem after resize.
   -h --help                     Show this screen.
   --version                     Show version.
-run $ 
-```
+
+# New features in 1.5
+Preconfigured image with package manager opkg and exploit tools gdb, gdbserver, strace
+full offline mode
+A coma
 
 [next page >>](https://github.com/nongiach/arm_now/wiki/The-filesystem)

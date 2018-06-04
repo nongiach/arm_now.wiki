@@ -41,3 +41,4 @@ Breakpoint 1, 0x004001a0 in ?? ()
           fcsr      fir  restart
       00000000 00739300 00000000 
 ```
+A full french writeup here: https://blog.frizn.fr/defcon-20/pwn-100

@@ -6,7 +6,7 @@ arm_now is a qemu powered tool that allows instant setup of virtual machines on 
 $ sudo pip3 install https://github.com/nongiach/arm_now/archive/master.zip
 $ sudo pip3 install arm_now # this is not recommended yet
 ```
-Actually, arm_now doesn't require any root privilege, you can install it as a normal user if you want as long as arm_now is in your path...
+Actually, arm_now doesn't require any root privilege, you can install it as a normal user if you want as long as arm_now is in your $PATH...
 
 # Start an arm Virtual Machine
 ```sh

@@ -28,7 +28,7 @@ index.html          100%[===================>]   4.55K  --.-KB/s    in 0.001s
 ```
 
 # Port forwarding
-
+In this example the tcp port 8080 of the host is redirected to the guest port 80.
 ```sh
 arm_now start --redir tcp:8080::80
 # opkg install netcat

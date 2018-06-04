@@ -69,4 +69,4 @@ Options:
 run $ 
 ```
 
-[next page >>](https://github.com/nongiach/arm_now/wiki/Things-you-want-to-know-about-rootfs)
+[next page >>](https://github.com/nongiach/arm_now/wiki/The-filesystem)

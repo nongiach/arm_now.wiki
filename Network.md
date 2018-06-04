@@ -32,7 +32,7 @@ In this example the tcp port 8080 of the host is redirected to the guest port 80
 ```sh
 arm_now start --redir tcp:8080::80
 # opkg install netcat
-# netcat -l -vv -p 80 # in the meantime do "curl 0:8080" on the host
+# netcat -l -vv -p 80
 Listening on any address 80 (www)
 Connection from 10.0.2.2:49374
 GET / HTTP/1.1
@@ -40,4 +40,10 @@ Host: 0:8080
 User-Agent: curl/7.59.0
 Accept: */*
 
+What else do you need?
+```
+In the meantime on the host
+```sh
+$ curl 0:8080
+What else do you need?
 ```

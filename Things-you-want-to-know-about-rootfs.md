@@ -1,3 +1,24 @@
+# The current directory can be shared with the guest
+Use the *--sync* option, you have to type the command *save* before exiting the guest.
+This might not work if there are a lot of files in the current directory.
+```sh
+$ ls
+a_file_created_on_the_host
+$ arm_now start armv5-eabi --clean --sync
+Welcome to Buildroot
+buildroot login: root
+# ls
+a_file_created_on_the_host
+# touch a_file_create_on_the_guest
+# ls
+a_file_created_on_the_host a_file_create_on_the_guest
+# save
+# poweroff
+( back to host, you can also ctrl+] to kill qemu )
+# ls
+a_file_created_on_the_host a_file_create_on_the_guest
+```
+
 # Resize the filesystem
 ```sh
 $ arm_now resize 200M

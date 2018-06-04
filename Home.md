@@ -1,1 +1,1 @@
-Welcome to the arm_now wiki!
+arm_now is a qemu powered tool that allows instant setup of virtual machines on arm cpu, mips, powerpc, nios2, x86 and more, for reverse, exploit, fuzzing and programming purpose.

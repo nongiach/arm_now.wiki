@@ -1,6 +1,6 @@
 # arm_now offline
 arm_now fully works offline you just need to download all image first,
-it takes about 20 seconds with a decent internet connection and only uses less than 200M on your drive.
+it takes about 20 seconds with a decent internet connection and only uses about 160MB on your drive.
 
 ```sh
 arm_now offline

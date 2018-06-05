@@ -29,7 +29,7 @@ Temporary breakpoint 1, 0x00405434 in main ()
 => 0x405434 <main+12>:	li	a0,-1
 ```
 
-# arm_now options
+# Usage
 ```sh
 arm_now
 Usage:

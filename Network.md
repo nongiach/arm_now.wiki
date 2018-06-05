@@ -1,5 +1,6 @@
 # Internet connection
 By default arm_now has a nat network interface already configured.
+
 ```sh
 $ arm_now start armv5-eabi
 # ip a 
@@ -46,4 +47,29 @@ In the meantime on the host
 ```sh
 $ curl 0:8080
 What else do you need?
+```
+
+# Download a file from the host
+
+From the host
+```sh
+$ ip --brief a
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             192.168.0.18/24 fe80::8531:bbd5:4c43:ee97/64 
+$ echo arm_now_is_awesome > secret
+$ python3 -m http.server
+```
+From the guest
+```
+$ arm_now start
+press ctrl+] to kill qemu
+Welcome to arm_now
+buildroot login: root
+# wget http://192.168.0.18:8000/secret
+secret              100%[===================>]      19  --.-KB/s    in 0s      
+2018-06-05 00:03:26 (142 KB/s) - 'secret' saved [19/19]
+# cat secret
+arm_now_is_awesome
+# # Here is a little qemu secret for you:
+# wget http://10.0.2.2:8000/secret
 ```

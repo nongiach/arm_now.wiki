@@ -70,6 +70,6 @@ secret              100%[===================>]      19  --.-KB/s    in 0s
 2018-06-05 00:03:26 (142 KB/s) - 'secret' saved [19/19]
 # cat secret
 arm_now_is_awesome
-# # Here is a little qemu secret for you:
+# # Here is a little qemu tips for you:
 # wget http://10.0.2.2:8000/secret
 ```
